@@ -126,7 +126,7 @@ function resolveInstalledExtensionId(
   const candidates = [
     installed.extensionId,
     installed.extensionId?.replace(/-full$/, ""),
-    `athas.${installed.languageId}`,
+    `lumide.${installed.languageId}`,
     `language.${installed.languageId}`,
   ].filter((candidate): candidate is string => Boolean(candidate));
 
@@ -142,7 +142,7 @@ function resolveInstalledExtensionId(
     }
   }
 
-  return installed.extensionId || `athas.${installed.languageId}`;
+  return installed.extensionId || `lumide.${installed.languageId}`;
 }
 
 async function installLanguageTools(languageId: string): Promise<void> {

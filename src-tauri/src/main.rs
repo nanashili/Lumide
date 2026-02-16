@@ -238,8 +238,8 @@ fn main() {
                   "report_bug" => {
                      let _ = window.emit("menu_report_bug", ());
                   }
-                  "about_athas" => {
-                     let _ = window.emit("menu_about_athas", ());
+                  "about_lumide" => {
+                     let _ = window.emit("menu_about_lumide", ());
                   }
                   // Window menu items
                   "minimize_window" => {

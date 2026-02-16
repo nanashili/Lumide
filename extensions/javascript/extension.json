@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.javascript",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.javascript",
   "name": "JavaScript",
   "displayName": "JavaScript",
   "version": "1.0.0",
   "description": "JavaScript language support with syntax highlighting, LSP, and tooling",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

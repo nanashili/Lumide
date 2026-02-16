@@ -147,7 +147,7 @@ pub fn get_installed_extensions() -> Result<Vec<String>, String> {
 fn get_extensions_dir() -> Result<PathBuf, String> {
    // Get app data directory
    let home_dir = dirs::home_dir().ok_or("Failed to get home directory")?;
-   let app_data_dir = home_dir.join(".athas");
+   let app_data_dir = home_dir.join(".lumide");
 
    // Create app data directory if it doesn't exist
    fs::create_dir_all(&app_data_dir)

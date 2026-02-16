@@ -145,7 +145,7 @@ impl TerminalConnection {
       // Then override with terminal-specific environment variables
       cmd.env("TERM", "xterm-256color");
       cmd.env("COLORTERM", "truecolor");
-      cmd.env("TERM_PROGRAM", "athas");
+      cmd.env("TERM_PROGRAM", "lumide");
       cmd.env("TERM_PROGRAM_VERSION", "1.0.0");
       cmd.env("SHELL", &shell_path);
       cmd.env("FORCE_COLOR", "1");

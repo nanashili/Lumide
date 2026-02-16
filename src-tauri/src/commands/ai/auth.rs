@@ -10,7 +10,7 @@ pub async fn store_auth_token(app: tauri::AppHandle, token: String) -> Result<()
       .map_err(|e| format!("Failed to access store: {e}"))?;
 
    store.set(
-      "athas_auth_token".to_string(),
+      "lumide_auth_token".to_string(),
       serde_json::Value::String(token),
    );
 
@@ -30,7 +30,7 @@ pub async fn get_auth_token(app: tauri::AppHandle) -> Result<Option<String>, Str
       .store("secure.json")
       .map_err(|e| format!("Failed to access store: {e}"))?;
 
-   match store.get("athas_auth_token") {
+   match store.get("lumide_auth_token") {
       Some(token) => {
          if let Some(token_str) = token.as_str() {
             Ok(Some(token_str.to_string()))
@@ -51,7 +51,7 @@ pub async fn remove_auth_token(app: tauri::AppHandle) -> Result<(), String> {
       .store("secure.json")
       .map_err(|e| format!("Failed to access store: {e}"))?;
 
-   let _removed = store.delete("athas_auth_token");
+   let _removed = store.delete("lumide_auth_token");
 
    store
       .save()

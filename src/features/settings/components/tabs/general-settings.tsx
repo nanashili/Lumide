@@ -101,10 +101,10 @@ export const GeneralSettings = () => {
       const os = await import("@tauri-apps/plugin-os");
       const plat = os.platform();
       const ver = os.version();
-      const report = `Environment\n\n- App: Athas ${version}\n- OS: ${plat} ${ver}\n\nProblem\n\nDescribe the issue here. Steps to reproduce, expected vs actual.\n`;
+      const report = `Environment\n\n- App: Lumide ${version}\n- OS: ${plat} ${ver}\n\nProblem\n\nDescribe the issue here. Steps to reproduce, expected vs actual.\n`;
       await writeText(report);
       const { openUrl } = await import("@tauri-apps/plugin-opener");
-      await openUrl("https://github.com/athasdev/athas/issues/new?template=bug_report.md");
+      await openUrl("https://github.com/lumidedev/lumide/issues/new?template=bug_report.md");
       showToast({ message: "Report template copied", type: "success" });
     } catch (err) {
       console.error("Failed to prepare bug report:", err);
@@ -210,8 +210,8 @@ export const GeneralSettings = () => {
             cliChecking
               ? "Checking..."
               : cliInstalled
-                ? "CLI command is installed at $HOME/.local/bin/athas"
-                : "Install 'athas' command to launch app from terminal"
+                ? "CLI command is installed at $HOME/.local/bin/lumide"
+                : "Install 'lumide' command to launch app from terminal"
           }
         >
           <div className="flex gap-2">

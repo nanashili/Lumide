@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Ruby language support with syntax highlighting (includes ERB)",
   "category": "language",
-  "author": "Athas Team",
+  "author": "Lumide Team",
   "capabilities": {
     "languageProvider": {
       "id": "ruby",

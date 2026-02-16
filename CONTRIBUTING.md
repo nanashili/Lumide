@@ -1,6 +1,6 @@
-# Contributing to Athas
+# Contributing to Lumide
 
-Thank you for contributing to Athas!
+Thank you for contributing to Lumide!
 
 Please check existing issues and pull requests before creating new ones.
 

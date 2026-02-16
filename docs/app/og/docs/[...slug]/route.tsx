@@ -62,7 +62,7 @@ export async function GET(
             A
           </div>
           <span style={{ fontSize: "28px", fontWeight: "600", color: "#e5e5e5" }}>
-            Athas Docs
+            Lumide Docs
           </span>
         </div>
         <div
@@ -91,7 +91,7 @@ export async function GET(
             fontSize: "20px",
           }}
         >
-          athas.dev/docs
+          lumide.dev/docs
         </div>
       </div>
     ),

@@ -130,7 +130,7 @@ class ConnectionStore {
 
   async migrateFromLocalStorage() {
     try {
-      const stored = localStorage.getItem("athas-remote-connections");
+      const stored = localStorage.getItem("lumide-remote-connections");
       if (stored) {
         const connections = JSON.parse(stored);
 
@@ -141,7 +141,7 @@ class ConnectionStore {
           });
         }
 
-        localStorage.removeItem("athas-remote-connections");
+        localStorage.removeItem("lumide-remote-connections");
         console.log("Successfully migrated connections from localStorage to Tauri Store");
       }
     } catch (error) {

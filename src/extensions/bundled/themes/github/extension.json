@@ -1,10 +1,10 @@
 {
-  "id": "athas.github",
+  "id": "lumide.github",
   "name": "GitHub",
   "displayName": "GitHub Theme",
   "description": "GitHub's color scheme with light and dark variants",
   "version": "1.0.0",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "license": "MIT",
   "category": "theme",
   "bundled": true,

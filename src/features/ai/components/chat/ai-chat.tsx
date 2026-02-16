@@ -264,7 +264,7 @@ const AIChat = memo(function AIChat({
           if (directAction.kind === "open_web_viewer" && directAction.url) {
             bufferActions.openWebViewerBuffer(directAction.url);
             chatActions.updateMessage(chatId, currentAssistantMessageId, {
-              content: `Opened ${directAction.url} in Athas web viewer.`,
+              content: `Opened ${directAction.url} in Lumide web viewer.`,
               isStreaming: false,
             });
           } else if (directAction.kind === "open_terminal" && directAction.command) {

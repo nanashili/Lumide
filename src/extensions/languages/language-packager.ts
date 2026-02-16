@@ -12,7 +12,7 @@ import type {
   PlatformExecutable,
 } from "../types/extension-manifest";
 
-const CDN_BASE_URL = import.meta.env.VITE_PARSER_CDN_URL || "https://athas.dev/extensions";
+const CDN_BASE_URL = import.meta.env.VITE_PARSER_CDN_URL || "https://lumide.dev/extensions";
 
 interface ExternalLanguageContribution {
   id: string;
@@ -158,7 +158,7 @@ function convertLanguageManifest(
     displayName: manifest.displayName || manifest.name,
     description: manifest.description || `${manifest.name} language support`,
     version: manifest.version || "1.0.0",
-    publisher: manifest.publisher || "Athas",
+    publisher: manifest.publisher || "Lumide",
     categories: toExtensionCategories(manifest.categories),
     languages,
     grammar: {

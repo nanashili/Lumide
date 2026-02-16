@@ -67,7 +67,7 @@ const useSessionStoreBase = create<SessionState>()(
       },
     }),
     {
-      name: "athas-tab-sessions",
+      name: "lumide-tab-sessions",
       version: 1,
     },
   ),

@@ -53,7 +53,7 @@ const root = process.cwd();
 const extensionsRoot = join(root, "extensions");
 const registryPath = join(extensionsRoot, "registry.json");
 const indexPath = join(extensionsRoot, "index.json");
-const cdnBaseUrl = process.env.EXTENSIONS_CDN_BASE_URL || "https://athas.dev/extensions";
+const cdnBaseUrl = process.env.EXTENSIONS_CDN_BASE_URL || "https://lumide.dev/extensions";
 const checkOnly = process.argv.includes("--check");
 
 function normalizeIndexCategory(raw?: string): IndexEntry["category"] {
@@ -134,7 +134,7 @@ async function buildCatalog() {
         : `${displayName} Language Support`,
       description: manifest.description || `${displayName} language support`,
       version: manifest.version || "1.0.0",
-      publisher: manifest.publisher || "Athas",
+      publisher: manifest.publisher || "Lumide",
       category: normalizeRegistryCategory(rawCategory),
       icon: `${cdnBaseUrl}/${folder}/icon.svg`,
       downloads: 0,

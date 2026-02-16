@@ -12,9 +12,9 @@ pub struct PermissionResponse {
    pub cancelled: bool,
 }
 
-/// Athas ACP Client implementation
+/// Lumide ACP Client implementation
 /// Handles requests from the agent (file access, terminals, permissions)
-pub struct AthasAcpClient {
+pub struct LumideAcpClient {
    app_handle: AppHandle,
    workspace_path: Option<String>,
    permission_tx: mpsc::Sender<PermissionResponse>,
@@ -22,7 +22,7 @@ pub struct AthasAcpClient {
    current_session_id: Arc<Mutex<Option<String>>>,
 }
 
-impl AthasAcpClient {
+impl LumideAcpClient {
    pub fn new(app_handle: AppHandle, workspace_path: Option<String>) -> Self {
       let (permission_tx, permission_rx) = mpsc::channel(32);
       Self {
@@ -134,8 +134,8 @@ impl AthasAcpClient {
          .and_then(|value| serde_json::to_string(value).ok())
          .unwrap_or_default();
 
-      let references_webviewer = tool_title.contains("athas.openWebViewer")
-         || raw_input_text.contains("athas.openWebViewer")
+      let references_webviewer = tool_title.contains("lumide.openWebViewer")
+         || raw_input_text.contains("lumide.openWebViewer")
          || (raw_input_text.contains("openWebViewer") && raw_input_text.contains("ext_method"));
 
       if !references_webviewer {
@@ -153,8 +153,8 @@ impl AthasAcpClient {
          .and_then(|value| serde_json::to_string(value).ok())
          .unwrap_or_default();
 
-      let references_terminal = tool_title.contains("athas.openTerminal")
-         || raw_input_text.contains("athas.openTerminal")
+      let references_terminal = tool_title.contains("lumide.openTerminal")
+         || raw_input_text.contains("lumide.openTerminal")
          || (raw_input_text.contains("openTerminal") && raw_input_text.contains("ext_method"));
 
       if !references_terminal {
@@ -167,7 +167,7 @@ impl AthasAcpClient {
          if candidate.is_empty() {
             continue;
          }
-         if candidate.contains("ext_method") || candidate.contains("athas.openTerminal") {
+         if candidate.contains("ext_method") || candidate.contains("lumide.openTerminal") {
             continue;
          }
          return Some(candidate.to_string());
@@ -204,7 +204,7 @@ impl AthasAcpClient {
 }
 
 #[async_trait(?Send)]
-impl acp::Client for AthasAcpClient {
+impl acp::Client for LumideAcpClient {
    async fn request_permission(
       &self,
       args: acp::RequestPermissionRequest,
@@ -257,7 +257,8 @@ impl acp::Client for AthasAcpClient {
             if response.approved {
                if let Some(url) = fallback_webviewer_url.clone() {
                   // Claude Code adapters may try to invoke ext_method via shell command.
-                  // Execute the equivalent Athas UI action directly and reject the shell tool call.
+                  // Execute the equivalent Lumide UI action directly and reject the shell tool
+                  // call.
                   self.emit_event(AcpEvent::UiAction {
                      session_id: session_id.clone(),
                      action: UiAction::OpenWebViewer { url },
@@ -266,7 +267,7 @@ impl acp::Client for AthasAcpClient {
                }
 
                if let Some(command) = fallback_terminal_command.clone() {
-                  // Same fallback for athas.openTerminal misuse through shell commands.
+                  // Same fallback for lumide.openTerminal misuse through shell commands.
                   self.emit_event(AcpEvent::UiAction {
                      session_id: session_id.clone(),
                      action: UiAction::OpenTerminal {
@@ -476,7 +477,7 @@ impl acp::Client for AthasAcpClient {
          serde_json::from_str(args.params.get()).unwrap_or(serde_json::Value::Null);
 
       match &*args.method {
-         "athas.openWebViewer" => {
+         "lumide.openWebViewer" => {
             let url = params
                .get("url")
                .and_then(|v| v.as_str())
@@ -493,7 +494,7 @@ impl acp::Client for AthasAcpClient {
                serde_json::value::to_raw_value(&response).unwrap().into(),
             ))
          }
-         "athas.openTerminal" => {
+         "lumide.openTerminal" => {
             let command = params
                .get("command")
                .and_then(|v| v.as_str())

@@ -7,7 +7,7 @@ export function GET() {
     .join("\n");
 
   return new Response(
-    `# Athas Documentation\n\n${content}`,
+    `# Lumide Documentation\n\n${content}`,
     { headers: { "Content-Type": "text/plain; charset=utf-8" } }
   );
 }

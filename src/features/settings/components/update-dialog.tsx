@@ -68,7 +68,7 @@ const UpdateDialog = ({
       <div className="space-y-4">
         <div className="text-text text-xs">
           <p>
-            A new version of Athas is available:{" "}
+            A new version of Lumide is available:{" "}
             <span className="font-semibold">{updateInfo.version}</span>
           </p>
           <p className="mt-1 text-text-lighter">Current version: {updateInfo.currentVersion}</p>

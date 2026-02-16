@@ -99,7 +99,7 @@ export const createSettingsActions = (params: SettingsActionsParams): Action[] =
             osSummary = navigator.userAgent;
           }
 
-          const text = `Environment\n\n- App: Athas ${version}\n- OS: ${osSummary}\n\nProblem\n\nDescribe the issue here. Steps to reproduce, expected vs actual.\n`;
+          const text = `Environment\n\n- App: Lumide ${version}\n- OS: ${osSummary}\n\nProblem\n\nDescribe the issue here. Steps to reproduce, expected vs actual.\n`;
 
           try {
             const { writeText } = await import("@tauri-apps/plugin-clipboard-manager");
@@ -109,7 +109,7 @@ export const createSettingsActions = (params: SettingsActionsParams): Action[] =
           }
 
           const { openUrl } = await import("@tauri-apps/plugin-opener");
-          await openUrl("https://github.com/athasdev/athas/issues/new?template=bug_report.md");
+          await openUrl("https://github.com/lumidedev/lumide/issues/new?template=bug_report.md");
         } catch (e) {
           console.error("Failed to prepare bug report:", e);
         }

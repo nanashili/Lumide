@@ -243,7 +243,8 @@ const useExtensionStoreBase = create<ExtensionStoreState>()(
               const { extensionInstaller } = await import("../installer/extension-installer");
 
               // Get WASM and query URLs from CDN
-              const cdnBase = import.meta.env.VITE_PARSER_CDN_URL || "https://athas.dev/extensions";
+              const cdnBase =
+                import.meta.env.VITE_PARSER_CDN_URL || "https://lumide.dev/extensions";
               const wasmUrl = `${cdnBase}/shared/parsers/tree-sitter-${caps.languageId}.wasm`;
               const queryUrl = `${cdnBase}/shared/queries/${caps.languageId}/highlights.scm`;
 

@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.lua",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.lua",
   "name": "Lua",
   "displayName": "Lua",
   "version": "1.0.0",
   "description": "Lua language support with syntax highlighting and LSP",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

@@ -1,5 +1,5 @@
 use super::{
-   client::{AthasAcpClient, PermissionResponse},
+   client::{LumideAcpClient, PermissionResponse},
    config::AgentRegistry,
    types::{AcpAgentStatus, AcpEvent, AgentConfig, SessionMode, SessionModeState, StopReason},
 };
@@ -48,7 +48,7 @@ struct AcpWorker {
    session_id: Option<acp::SessionId>,
    process: Option<Child>,
    io_handle: Option<tokio::task::JoinHandle<()>>,
-   client: Option<Arc<AthasAcpClient>>,
+   client: Option<Arc<LumideAcpClient>>,
    agent_id: Option<String>,
    app_handle: Option<AppHandle>,
 }
@@ -128,7 +128,7 @@ impl AcpWorker {
       }
 
       // Create ACP client
-      let client = Arc::new(AthasAcpClient::new(
+      let client = Arc::new(LumideAcpClient::new(
          app_handle.clone(),
          workspace_path.clone(),
       ));
@@ -156,17 +156,17 @@ impl AcpWorker {
       // Initialize connection with timeout
       let mut client_meta = acp::Meta::new();
       client_meta.insert(
-         "athas".to_string(),
+         "lumide".to_string(),
          json!({
             "extensionMethods": [
                {
-                  "name": "athas.openWebViewer",
-                  "description": "Open a URL in Athas web viewer",
+                  "name": "lumide.openWebViewer",
+                  "description": "Open a URL in Lumide web viewer",
                   "params": { "url": "string" }
                },
                {
-                  "name": "athas.openTerminal",
-                  "description": "Open a terminal tab in Athas",
+                  "name": "lumide.openTerminal",
+                  "description": "Open a terminal tab in Lumide",
                   "params": { "command": "string|null" }
                }
             ],
@@ -185,7 +185,10 @@ impl AcpWorker {
 
       let init_request = acp::InitializeRequest::new(acp::ProtocolVersion::LATEST)
          .client_capabilities(client_capabilities)
-         .client_info(acp::Implementation::new("Athas", env!("CARGO_PKG_VERSION")));
+         .client_info(acp::Implementation::new(
+            "Lumide",
+            env!("CARGO_PKG_VERSION"),
+         ));
 
       log::info!("Sending ACP initialize request...");
 

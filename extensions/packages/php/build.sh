@@ -59,4 +59,4 @@ echo "Build complete! Package files created:"
 ls -lh "$PACKAGE_DIR"/*.tar.gz
 
 echo ""
-echo "Upload these to athas.dev/extensions/packages/php/"
+echo "Upload these to lumide.dev/extensions/packages/php/"

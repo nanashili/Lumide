@@ -439,7 +439,7 @@ impl ToolRegistry {
       };
 
       format!(
-         "https://athas.dev/extensions/packages/lua/lua-{}.tar.gz",
+         "https://lumide.dev/extensions/packages/lua/lua-{}.tar.gz",
          platform
       )
    }

@@ -1,13 +1,13 @@
 {
-  "id": "athas.rust-full",
+  "id": "lumide.rust-full",
   "name": "Rust Tools",
   "displayName": "Rust Tools",
-  "description": "rust-analyzer, rustfmt, and clippy packaged for Athas",
+  "description": "rust-analyzer, rustfmt, and clippy packaged for Lumide",
   "version": "1.0.0",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "license": "MIT",
   "category": "language",
-  "icon": "https://athas.dev/extensions/packages/rust/icon.svg",
+  "icon": "https://lumide.dev/extensions/packages/rust/icon.svg",
   "capabilities": {
     "type": "language",
     "languageId": "rust",
@@ -50,22 +50,22 @@
     "minVersion": "0.3.0",
     "platforms": {
       "darwin-arm64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/rust/rust-darwin-arm64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/rust/rust-darwin-arm64.tar.gz",
         "size": 0,
         "checksum": ""
       },
       "darwin-x64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/rust/rust-darwin-x64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/rust/rust-darwin-x64.tar.gz",
         "size": 0,
         "checksum": ""
       },
       "linux-x64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/rust/rust-linux-x64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/rust/rust-linux-x64.tar.gz",
         "size": 0,
         "checksum": ""
       },
       "win32-x64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/rust/rust-win32-x64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/rust/rust-win32-x64.tar.gz",
         "size": 0,
         "checksum": ""
       }

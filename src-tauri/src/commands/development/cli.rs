@@ -10,7 +10,7 @@ fn get_cli_script_path() -> Result<std::path::PathBuf, String> {
    Ok(std::path::PathBuf::from(home)
       .join(".local")
       .join("bin")
-      .join("athas"))
+      .join("lumide"))
 }
 
 #[cfg(windows)]
@@ -18,9 +18,9 @@ fn get_cli_script_path() -> Result<std::path::PathBuf, String> {
    let home = std::env::var("USERPROFILE")
       .map_err(|_| "Failed to get user profile directory".to_string())?;
    Ok(std::path::PathBuf::from(home)
-      .join(".athas")
+      .join(".lumide")
       .join("bin")
-      .join("athas.cmd"))
+      .join("lumide.cmd"))
 }
 
 #[command]
@@ -39,16 +39,16 @@ pub fn install_cli_command() -> Result<String, String> {
 
    // Create the CLI launcher script content
    let script_content = r#"#!/bin/bash
-# Athas CLI launcher
+# Lumide CLI launcher
 
-# Try to find Athas.app in common locations
-if [ -d "/Applications/Athas.app" ]; then
-    open -a "/Applications/Athas.app" "$@"
-elif [ -d "$HOME/Applications/Athas.app" ]; then
-    open -a "$HOME/Applications/Athas.app" "$@"
+# Try to find Lumide.app in common locations
+if [ -d "/Applications/Lumide.app" ]; then
+    open -a "/Applications/Lumide.app" "$@"
+elif [ -d "$HOME/Applications/Lumide.app" ]; then
+    open -a "$HOME/Applications/Lumide.app" "$@"
 else
     # Fallback: try to open by name (macOS will search)
-    open -a "Athas" "$@"
+    open -a "Lumide" "$@"
 fi
 "#;
 
@@ -92,18 +92,18 @@ pub fn install_cli_command() -> Result<String, String> {
 
    // Create the CLI launcher batch script content
    let script_content = r#"@echo off
-REM Athas CLI launcher for Windows
+REM Lumide CLI launcher for Windows
 
-REM Try to find Athas.exe in common locations
-if exist "%LOCALAPPDATA%\Programs\Athas\Athas.exe" (
-    start "" "%LOCALAPPDATA%\Programs\Athas\Athas.exe" %*
-) else if exist "%PROGRAMFILES%\Athas\Athas.exe" (
-    start "" "%PROGRAMFILES%\Athas\Athas.exe" %*
-) else if exist "%PROGRAMFILES(X86)%\Athas\Athas.exe" (
-    start "" "%PROGRAMFILES(X86)%\Athas\Athas.exe" %*
+REM Try to find Lumide.exe in common locations
+if exist "%LOCALAPPDATA%\Programs\Lumide\Lumide.exe" (
+    start "" "%LOCALAPPDATA%\Programs\Lumide\Lumide.exe" %*
+) else if exist "%PROGRAMFILES%\Lumide\Lumide.exe" (
+    start "" "%PROGRAMFILES%\Lumide\Lumide.exe" %*
+) else if exist "%PROGRAMFILES(X86)%\Lumide\Lumide.exe" (
+    start "" "%PROGRAMFILES(X86)%\Lumide\Lumide.exe" %*
 ) else (
-    echo Error: Athas installation not found
-    echo Please ensure Athas is installed in one of the standard locations
+    echo Error: Lumide installation not found
+    echo Please ensure Lumide is installed in one of the standard locations
     exit /b 1
 )
 "#;
@@ -113,7 +113,7 @@ if exist "%LOCALAPPDATA%\Programs\Athas\Athas.exe" (
       .map_err(|e| format!("Failed to write CLI script: {}", e))?;
 
    let path_instruction = format!(
-      "CLI command installed successfully at {}.\n\nTo use 'athas' from anywhere, add the \
+      "CLI command installed successfully at {}.\n\nTo use 'lumide' from anywhere, add the \
        following directory to your PATH:\n{}\n\nYou can do this by:\n1. Search for 'Environment \
        Variables' in Windows Settings\n2. Edit the 'Path' variable under User variables\n3. Add \
        the directory above\n4. Restart your terminal",
@@ -129,17 +129,17 @@ if exist "%LOCALAPPDATA%\Programs\Athas\Athas.exe" (
 #[command]
 pub fn get_cli_install_command() -> Result<String, String> {
    Ok(
-      r#"mkdir -p ~/.local/bin && cat > ~/.local/bin/athas << 'EOF'
+      r#"mkdir -p ~/.local/bin && cat > ~/.local/bin/lumide << 'EOF'
 #!/bin/bash
-if [ -d "/Applications/Athas.app" ]; then
-    open -a "/Applications/Athas.app" "$@"
-elif [ -d "$HOME/Applications/Athas.app" ]; then
-    open -a "$HOME/Applications/Athas.app" "$@"
+if [ -d "/Applications/Lumide.app" ]; then
+    open -a "/Applications/Lumide.app" "$@"
+elif [ -d "$HOME/Applications/Lumide.app" ]; then
+    open -a "$HOME/Applications/Lumide.app" "$@"
 else
-    open -a "Athas" "$@"
+    open -a "Lumide" "$@"
 fi
 EOF
-chmod +x ~/.local/bin/athas"#
+chmod +x ~/.local/bin/lumide"#
          .to_string(),
    )
 }
@@ -148,17 +148,17 @@ chmod +x ~/.local/bin/athas"#
 #[cfg(all(unix, not(target_os = "macos")))]
 #[command]
 pub fn get_cli_install_command() -> Result<String, String> {
-   Ok(r#"mkdir -p ~/.local/bin && cat > ~/.local/bin/athas << 'EOF'
+   Ok(r#"mkdir -p ~/.local/bin && cat > ~/.local/bin/lumide << 'EOF'
 #!/bin/bash
-ATHAS_PATH=$(command -v athas 2>/dev/null || find /opt /usr/local -name "athas" -type f 2>/dev/null | head -1)
-if [ -n "$ATHAS_PATH" ] && [ -x "$ATHAS_PATH" ]; then
-    "$ATHAS_PATH" "$@"
+LUMIDE_PATH=$(command -v lumide 2>/dev/null || find /opt /usr/local -name "lumide" -type f 2>/dev/null | head -1)
+if [ -n "$LUMIDE_PATH" ] && [ -x "$LUMIDE_PATH" ]; then
+    "$LUMIDE_PATH" "$@"
 else
-    echo "Athas not found. Please ensure it is installed."
+    echo "Lumide not found. Please ensure it is installed."
     exit 1
 fi
 EOF
-chmod +x ~/.local/bin/athas"#
+chmod +x ~/.local/bin/lumide"#
       .to_string())
 }
 
@@ -180,18 +180,18 @@ pub fn uninstall_cli_command() -> Result<String, String> {
 #[cfg(windows)]
 #[command]
 pub fn get_cli_install_command() -> Result<String, String> {
-   Ok(r#"mkdir "%USERPROFILE%\.athas\bin" 2>nul & (
+   Ok(r#"mkdir "%USERPROFILE%\.lumide\bin" 2>nul & (
 echo @echo off
-echo REM Athas CLI launcher for Windows
-echo if exist "%LOCALAPPDATA%\Programs\Athas\Athas.exe" ^(
-echo     start "" "%LOCALAPPDATA%\Programs\Athas\Athas.exe" %%*
-echo ^) else if exist "%PROGRAMFILES%\Athas\Athas.exe" ^(
-echo     start "" "%PROGRAMFILES%\Athas\Athas.exe" %%*
+echo REM Lumide CLI launcher for Windows
+echo if exist "%LOCALAPPDATA%\Programs\Lumide\Lumide.exe" ^(
+echo     start "" "%LOCALAPPDATA%\Programs\Lumide\Lumide.exe" %%*
+echo ^) else if exist "%PROGRAMFILES%\Lumide\Lumide.exe" ^(
+echo     start "" "%PROGRAMFILES%\Lumide\Lumide.exe" %%*
 echo ^) else ^(
-echo     echo Error: Athas installation not found
+echo     echo Error: Lumide installation not found
 echo     exit /b 1
 echo ^)
-) > "%USERPROFILE%\.athas\bin\athas.cmd""#
+) > "%USERPROFILE%\.lumide\bin\lumide.cmd""#
       .to_string())
 }
 

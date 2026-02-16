@@ -94,10 +94,10 @@ static WEB_VIEWER_COUNTER: AtomicU32 = AtomicU32::new(0);
 /// Captures app-level shortcuts and stores them for polling
 const SHORTCUT_INTERCEPTOR_SCRIPT: &str = r#"
 (function() {
-  if (window.__ATHAS_SHORTCUTS_LOADED__) return;
-  window.__ATHAS_SHORTCUTS_LOADED__ = true;
+  if (window.__LUMIDE_SHORTCUTS_LOADED__) return;
+  window.__LUMIDE_SHORTCUTS_LOADED__ = true;
 
-  window.__ATHAS_PENDING_SHORTCUT__ = null;
+  window.__LUMIDE_PENDING_SHORTCUT__ = null;
 
   document.addEventListener('keydown', function(e) {
     const isMod = e.metaKey || e.ctrlKey;
@@ -125,14 +125,14 @@ const SHORTCUT_INTERCEPTOR_SCRIPT: &str = r#"
     if (shortcut) {
       e.preventDefault();
       e.stopPropagation();
-      window.__ATHAS_PENDING_SHORTCUT__ = shortcut;
+      window.__LUMIDE_PENDING_SHORTCUT__ = shortcut;
     }
   }, true);
 
   // Helper to get and clear pending shortcut
-  window.__ATHAS_GET_SHORTCUT__ = function() {
-    const s = window.__ATHAS_PENDING_SHORTCUT__;
-    window.__ATHAS_PENDING_SHORTCUT__ = null;
+  window.__LUMIDE_GET_SHORTCUT__ = function() {
+    const s = window.__LUMIDE_PENDING_SHORTCUT__;
+    window.__LUMIDE_PENDING_SHORTCUT__ = null;
     return s;
   };
 })();
@@ -379,10 +379,10 @@ pub async fn poll_webview_shortcut(
          .eval(
             r#"
             (function() {
-               var s = window.__ATHAS_PENDING_SHORTCUT__;
+               var s = window.__LUMIDE_PENDING_SHORTCUT__;
                if (s) {
-                  window.__ATHAS_PENDING_SHORTCUT__ = null;
-                  window.location.hash = '__athas_shortcut=' + s;
+                  window.__LUMIDE_PENDING_SHORTCUT__ = null;
+                  window.location.hash = '__lumide_shortcut=' + s;
                }
             })();
             "#,
@@ -398,7 +398,7 @@ pub async fn poll_webview_shortcut(
          .map_err(|e| format!("Failed to get URL: {e}"))?;
       let hash = url.fragment().unwrap_or("");
 
-      if let Some(shortcut) = hash.strip_prefix("__athas_shortcut=") {
+      if let Some(shortcut) = hash.strip_prefix("__lumide_shortcut=") {
          // Clear the hash
          webview
             .eval("window.location.hash = '';")

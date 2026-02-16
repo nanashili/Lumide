@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.bash",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.bash",
   "name": "Bash",
   "displayName": "Bash",
   "version": "1.0.0",
   "description": "Bash/Shell script support with syntax highlighting and LSP",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

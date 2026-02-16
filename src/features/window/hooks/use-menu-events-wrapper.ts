@@ -170,19 +170,19 @@ export function useMenuEventsWrapper() {
     onThemeChange: (theme: string) => updateSetting("theme", theme),
     onAbout: async () => {
       const version = await fetchRawAppVersion();
-      const aboutText = `Athas Code Editor
+      const aboutText = `Lumide Code Editor
 Version: ${version}
 Built with: React, TypeScript, Tauri
 License: MIT
 
 A lightweight, fast code editor for developers.
 
-GitHub: https://github.com/athasdev/athas`;
+GitHub: https://github.com/lumidedev/lumide`;
 
       alert(aboutText);
     },
     onHelp: () => {
-      const helpText = `Athas Help - Keyboard Shortcuts
+      const helpText = `Lumide Help - Keyboard Shortcuts
 
 File:
 • Ctrl+N (Cmd+N): New File
@@ -207,7 +207,7 @@ Go:
 • Ctrl+G (Cmd+G): Go to Line
 • Ctrl+Shift+P (Cmd+Shift+P): Command Palette
 
-For more help: https://github.com/athasdev/athas`;
+For more help: https://github.com/lumidedev/lumide`;
 
       alert(helpText);
     },
@@ -225,7 +225,7 @@ For more help: https://github.com/athasdev/athas`;
           osSummary = navigator.userAgent;
         }
 
-        const text = `Environment\n\n- App: Athas ${version}\n- OS: ${osSummary}\n\nProblem\n\nDescribe the issue here. Steps to reproduce, expected vs actual.\n`;
+        const text = `Environment\n\n- App: Lumide ${version}\n- OS: ${osSummary}\n\nProblem\n\nDescribe the issue here. Steps to reproduce, expected vs actual.\n`;
         try {
           const { writeText } = await import("@tauri-apps/plugin-clipboard-manager");
           await writeText(text);
@@ -235,21 +235,21 @@ For more help: https://github.com/athasdev/athas`;
         }
 
         const { openUrl } = await import("@tauri-apps/plugin-opener");
-        await openUrl("https://github.com/athasdev/athas/issues/new?template=bug_report.md");
+        await openUrl("https://github.com/lumidedev/lumide/issues/new?template=bug_report.md");
       } catch (e) {
         console.error("Failed to prepare bug report:", e);
       }
     },
-    onAboutAthas: async () => {
+    onAboutLumide: async () => {
       const version = await fetchRawAppVersion();
-      const aboutText = `Athas Code Editor
+      const aboutText = `Lumide Code Editor
 Version: ${version}
 Built with: React, TypeScript, Tauri
 License: MIT
 
 A lightweight, fast code editor for developers.
 
-GitHub: https://github.com/athasdev/athas`;
+GitHub: https://github.com/lumidedev/lumide`;
 
       alert(aboutText);
     },

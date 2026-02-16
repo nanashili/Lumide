@@ -41,11 +41,11 @@ export const AccountMenu = ({ iconSize = 14, className }: AccountMenuProps) => {
   };
 
   const handleManageAccount = async () => {
-    await openUrl("https://athas.dev/dashboard");
+    await openUrl("https://lumide.dev/dashboard");
   };
 
   const handleViewPricing = async () => {
-    await openUrl("https://athas.dev/pricing");
+    await openUrl("https://lumide.dev/pricing");
   };
 
   const subscriptionStatus = subscription?.status ?? "free";

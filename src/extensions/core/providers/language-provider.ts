@@ -105,7 +105,7 @@ async function loadWasmParser(caps: LanguageCapabilities): Promise<void> {
   // If it's a relative path (starts with /), use it directly from public
   // Otherwise, fetch from CDN
   if (!wasmUrl.startsWith("/") && !wasmUrl.startsWith("http")) {
-    const cdnBase = import.meta.env.VITE_PARSER_CDN_URL || "https://athas.dev/extensions";
+    const cdnBase = import.meta.env.VITE_PARSER_CDN_URL || "https://lumide.dev/extensions";
     wasmUrl = `${cdnBase}/shared/parsers/${wasmUrl}`;
   }
 
@@ -120,7 +120,7 @@ async function loadWasmParser(caps: LanguageCapabilities): Promise<void> {
   // Determine highlight query URL
   let highlightQueryUrl = caps.grammar.highlightQuery;
   if (!highlightQueryUrl.startsWith("/") && !highlightQueryUrl.startsWith("http")) {
-    const cdnBase = import.meta.env.VITE_PARSER_CDN_URL || "https://athas.dev/extensions";
+    const cdnBase = import.meta.env.VITE_PARSER_CDN_URL || "https://lumide.dev/extensions";
     highlightQueryUrl = `${cdnBase}/shared/queries/${caps.languageId}/highlights.scm`;
   }
 

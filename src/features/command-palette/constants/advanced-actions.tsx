@@ -93,7 +93,7 @@ export const createAdvancedActions = (params: AdvancedActionsParams): Action[] =
     {
       id: "cli-install",
       label: "CLI: Install Terminal Command",
-      description: "Install 'athas' command for terminal",
+      description: "Install 'lumide' command for terminal",
       icon: <Terminal size={14} />,
       category: "CLI",
       action: async () => {

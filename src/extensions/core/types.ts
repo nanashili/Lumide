@@ -36,7 +36,7 @@ export type ExtensionState =
  */
 export interface ExtensionManifest {
   // Required metadata
-  id: string; // Unique identifier (e.g., "athas.typescript", "athas.one-dark")
+  id: string; // Unique identifier (e.g., "lumide.typescript", "lumide.one-dark")
   name: string; // Short name (e.g., "TypeScript", "One Dark")
   displayName: string; // Full display name (e.g., "TypeScript Language Support")
   description: string;

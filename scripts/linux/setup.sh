@@ -2,7 +2,7 @@
 
 set -e
 
-echo "Setting up Athas development environment for Linux..."
+echo "Setting up Lumide development environment for Linux..."
 
 RED='\033[0;31m'
 GREEN='\033[0;32m'
@@ -136,7 +136,7 @@ verify_basic() {
 }
 
 main() {
-    print_status "Starting Athas development environment setup..."
+    print_status "Starting Lumide development environment setup..."
 
     if [[ "$OSTYPE" != "linux-gnu"* ]]; then
         print_error "This script is designed for Linux only."

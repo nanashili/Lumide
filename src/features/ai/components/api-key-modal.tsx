@@ -50,7 +50,7 @@ const ApiKeyModal = ({
 
   const getApiKeyPlaceholder = () => {
     switch (providerId) {
-      case "athas":
+      case "lumide":
         return "No API key needed - subscription based";
       case "openrouter":
         return "sk-or-v1-xxxxxxxxxxxxxxxxxxxx";
@@ -63,16 +63,16 @@ const ApiKeyModal = ({
 
   const getInstructions = () => {
     switch (providerId) {
-      case "athas":
+      case "lumide":
         return {
-          title: "Athas AI Subscription:",
+          title: "Lumide AI Subscription:",
           steps: [
             "Choose a subscription plan that fits your needs",
             "Get unlimited access to premium AI models",
             "No API key management required",
             "Focus on coding, we handle the rest",
           ],
-          link: "https://athas.dev/pricing",
+          link: "https://lumide.dev/pricing",
         };
       case "openrouter":
         return {

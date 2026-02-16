@@ -125,7 +125,7 @@ function Install-ProjectDeps {
 }
 
 function main {
-    Write-Status "Starting Athas development environment setup..."
+    Write-Status "Starting Lumide development environment setup..."
 
     if ($env:OS -ne "Windows_NT") {
         Write-Error "This script is designed for Windows only."

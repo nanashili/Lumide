@@ -1,7 +1,7 @@
 import { invoke } from "@tauri-apps/api/core";
 import { fetch as tauriFetch } from "@tauri-apps/plugin-http";
 
-const API_BASE = import.meta.env.VITE_API_URL || "https://athas.dev";
+const API_BASE = import.meta.env.VITE_API_URL || "https://lumide.dev";
 
 export interface AuthUser {
   id: number;

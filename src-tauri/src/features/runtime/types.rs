@@ -9,7 +9,7 @@ pub enum RuntimeStatus {
    NotInstalled,
    /// Runtime is available on system PATH
    SystemAvailable,
-   /// Runtime was downloaded and managed by Athas
+   /// Runtime was downloaded and managed by Lumide
    ManagedInstalled,
    /// Runtime path is configured by user in settings
    CustomConfigured,
@@ -21,7 +21,7 @@ pub enum RuntimeStatus {
 pub enum RuntimeSource {
    /// Found on system PATH
    System,
-   /// Downloaded and managed by Athas
+   /// Downloaded and managed by Lumide
    Managed,
    /// User-configured custom path
    Custom,

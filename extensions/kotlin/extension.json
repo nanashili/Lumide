@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.kotlin",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.kotlin",
   "name": "Kotlin",
   "displayName": "Kotlin",
   "version": "1.0.0",
   "description": "Kotlin language support with syntax highlighting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

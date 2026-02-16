@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.zig",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.zig",
   "name": "Zig",
   "displayName": "Zig",
   "version": "1.0.0",
   "description": "Zig language support with syntax highlighting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

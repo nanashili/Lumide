@@ -21,7 +21,7 @@ interface FontActions {
   clearError: () => void;
 }
 
-const FONT_CACHE_KEY = "athas_font_cache";
+const FONT_CACHE_KEY = "lumide_font_cache";
 const FONT_CACHE_EXPIRY = 24 * 60 * 60 * 1000; // 24 hours in milliseconds
 
 interface FontCache {

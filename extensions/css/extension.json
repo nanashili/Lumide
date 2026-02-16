@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.css",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.css",
   "name": "CSS",
   "displayName": "CSS",
   "version": "1.0.0",
   "description": "CSS language support with syntax highlighting, LSP, and formatting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

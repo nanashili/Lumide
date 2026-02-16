@@ -7,8 +7,8 @@ import { toast } from "@/stores/toast-store";
 /**
  * Hook to handle deep link URLs
  * Supports:
- *   athas://extension/install/{extensionId}
- *   athas://auth/callback?token={token}
+ *   lumide://extension/install/{extensionId}
+ *   lumide://auth/callback?token={token}
  */
 export function useDeepLink() {
   useEffect(() => {
@@ -28,7 +28,7 @@ function handleDeepLink(url: string) {
   try {
     const parsed = new URL(url);
 
-    if (parsed.protocol !== "athas:") {
+    if (parsed.protocol !== "lumide:") {
       return;
     }
 

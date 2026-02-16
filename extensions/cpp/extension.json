@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.cpp",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.cpp",
   "name": "C++",
   "displayName": "C++",
   "version": "1.0.0",
   "description": "C++ language support with syntax highlighting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

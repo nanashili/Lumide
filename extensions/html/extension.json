@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.html",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.html",
   "name": "HTML",
   "displayName": "HTML",
   "version": "1.0.0",
   "description": "HTML language support with syntax highlighting, LSP, and formatting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

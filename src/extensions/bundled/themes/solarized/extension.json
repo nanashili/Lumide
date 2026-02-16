@@ -1,10 +1,10 @@
 {
-  "id": "athas.solarized",
+  "id": "lumide.solarized",
   "name": "Solarized",
   "displayName": "Solarized Theme",
   "description": "Precision colors for machines and people",
   "version": "1.0.0",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "license": "MIT",
   "category": "theme",
   "bundled": true,

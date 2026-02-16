@@ -99,7 +99,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Auto-update system with GitHub Releases integration
 - Markdown preview button in editor toolbar
-- Deep link support (`athas://` protocol)
+- Deep link support (`lumide://` protocol)
 - Linting service with Tauri backend support
 - Symlink support for file explorer and icon themes
 - Keymaps feature with customizable keyboard shortcuts
@@ -233,14 +233,14 @@ Initial release
 
 ---
 
-[0.3.2]: https://github.com/athasdev/athas/compare/v0.3.1...v0.3.2
-[0.3.1]: https://github.com/athasdev/athas/compare/v0.3.0...v0.3.1
-[0.3.0]: https://github.com/athasdev/athas/compare/v0.2.6...v0.3.0
-[0.2.6]: https://github.com/athasdev/athas/compare/v0.2.5...v0.2.6
-[0.2.5]: https://github.com/athasdev/athas/compare/v0.2.4...v0.2.5
-[0.2.4]: https://github.com/athasdev/athas/compare/v0.2.2...v0.2.4
-[0.2.2]: https://github.com/athasdev/athas/compare/v0.2.1...v0.2.2
-[0.2.1]: https://github.com/athasdev/athas/compare/v0.1.2...v0.2.1
-[0.1.2]: https://github.com/athasdev/athas/compare/v0.1.1...v0.1.2
-[0.1.1]: https://github.com/athasdev/athas/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/athasdev/athas/releases/tag/v0.1.0
+[0.3.2]: https://github.com/lumidedev/lumide/compare/v0.3.1...v0.3.2
+[0.3.1]: https://github.com/lumidedev/lumide/compare/v0.3.0...v0.3.1
+[0.3.0]: https://github.com/lumidedev/lumide/compare/v0.2.6...v0.3.0
+[0.2.6]: https://github.com/lumidedev/lumide/compare/v0.2.5...v0.2.6
+[0.2.5]: https://github.com/lumidedev/lumide/compare/v0.2.4...v0.2.5
+[0.2.4]: https://github.com/lumidedev/lumide/compare/v0.2.2...v0.2.4
+[0.2.2]: https://github.com/lumidedev/lumide/compare/v0.2.1...v0.2.2
+[0.2.1]: https://github.com/lumidedev/lumide/compare/v0.1.2...v0.2.1
+[0.1.2]: https://github.com/lumidedev/lumide/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/lumidedev/lumide/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/lumidedev/lumide/releases/tag/v0.1.0

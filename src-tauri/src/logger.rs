@@ -3,12 +3,12 @@ use log::LevelFilter;
 use tauri::{Runtime, plugin::TauriPlugin};
 use tauri_plugin_log::Builder;
 
-/// logs go to `~/Library/Logs/com.athas-code.app/Athas.log` on macOS
+/// logs go to `~/Library/Logs/com.lumide-code.app/Lumide.log` on macOS
 pub fn init<R: Runtime>(level: LevelFilter) -> TauriPlugin<R> {
    Builder::new()
-      .level(LevelFilter::Warn) // external crates unrelated to "athas"
+      .level(LevelFilter::Warn) // external crates unrelated to "lumide"
       .level_for("interceptor", level) // interceptor
-      .level_for("athas_code", level) // athas
+      .level_for("lumide_code", level) // lumide
       .format(|cb, _, record| {
          use env_logger::fmt::style;
          let style = match record.level() {

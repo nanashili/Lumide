@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.vue",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.vue",
   "name": "Vue",
   "displayName": "Vue",
   "version": "1.0.0",
   "description": "Vue language support with syntax highlighting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

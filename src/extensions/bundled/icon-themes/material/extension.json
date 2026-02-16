@@ -1,10 +1,10 @@
 {
-  "id": "athas.material-icons",
+  "id": "lumide.material-icons",
   "name": "Material Icons",
   "displayName": "Material File Icons",
   "description": "Material Design inspired file icons with rich colors",
   "version": "1.0.0",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "license": "MIT",
   "category": "icon-theme",
   "bundled": true,

@@ -21,8 +21,8 @@ export default async function Page(props: { params: Promise<{ slug?: string[] }>
     <DocsPage
       toc={page.data.toc}
       editOnGithub={{
-        owner: "athasdev",
-        repo: "athas",
+        owner: "lumidedev",
+        repo: "lumide",
         sha: "master",
         path: `docs/content/docs/${filePath}`,
       }}

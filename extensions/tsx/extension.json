@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.tsx",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.tsx",
   "name": "TSX",
   "displayName": "TypeScript JSX",
   "version": "1.0.0",
   "description": "TypeScript JSX/React support with syntax highlighting, LSP, and tooling",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

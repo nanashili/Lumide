@@ -207,7 +207,7 @@ async function release() {
 
   log("\n✨ Release process complete!\n", "green");
   log(`GitHub Actions will now build and release v${newVersion}`, "cyan");
-  log(`View the progress at: https://github.com/athasdev/athas/actions\n`, "cyan");
+  log(`View the progress at: https://github.com/lumidedev/lumide/actions\n`, "cyan");
 }
 
 // Run the release

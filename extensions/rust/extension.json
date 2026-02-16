@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.rust",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.rust",
   "name": "Rust",
   "displayName": "Rust",
   "version": "1.0.0",
   "description": "Rust language support with syntax highlighting and LSP",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

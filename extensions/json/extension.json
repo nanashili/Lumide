@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.json",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.json",
   "name": "JSON",
   "displayName": "JSON",
   "version": "1.0.0",
   "description": "JSON language support with syntax highlighting, LSP, and formatting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

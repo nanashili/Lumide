@@ -186,7 +186,7 @@ const CustomMenuBar = ({ activeMenu, setActiveMenu }: Props) => {
         <Menu aria-label="Help">
           <MenuItem onClick={() => handleClickEmit("menu_help")}>Help</MenuItem>
           <MenuItem separator />
-          <MenuItem onClick={() => handleClickEmit("menu_about_athas")}>About Athas</MenuItem>
+          <MenuItem onClick={() => handleClickEmit("menu_about_lumide")}>About Lumide</MenuItem>
         </Menu>
       ),
     }),

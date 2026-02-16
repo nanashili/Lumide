@@ -1,13 +1,13 @@
 {
-  "id": "athas.css",
+  "id": "lumide.css",
   "name": "CSS",
   "displayName": "CSS Language Support",
   "description": "CSS language support with IntelliSense, formatting, and snippets",
   "version": "1.0.0",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "license": "MIT",
   "category": "language",
-  "icon": "https://athas.dev/extensions/packages/css/icon.svg",
+  "icon": "https://lumide.dev/extensions/packages/css/icon.svg",
   "capabilities": {
     "type": "language",
     "languageId": "css",
@@ -35,27 +35,27 @@
     "minVersion": "0.3.0",
     "platforms": {
       "darwin-arm64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/css/css-darwin-arm64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/css/css-darwin-arm64.tar.gz",
         "size": 0,
         "checksum": ""
       },
       "darwin-x64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/css/css-darwin-x64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/css/css-darwin-x64.tar.gz",
         "size": 0,
         "checksum": ""
       },
       "linux-x64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/css/css-linux-x64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/css/css-linux-x64.tar.gz",
         "size": 0,
         "checksum": ""
       },
       "linux-arm64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/css/css-linux-arm64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/css/css-linux-arm64.tar.gz",
         "size": 0,
         "checksum": ""
       },
       "win32-x64": {
-        "downloadUrl": "https://athas.dev/extensions/packages/css/css-win32-x64.tar.gz",
+        "downloadUrl": "https://lumide.dev/extensions/packages/css/css-win32-x64.tar.gz",
         "size": 0,
         "checksum": ""
       }

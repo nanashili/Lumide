@@ -29,8 +29,8 @@ export default function Layout({ children }: { children: ReactNode }) {
       nav={{
         title: (
           <div className="flex items-center gap-2">
-            <Image src={`${basePath}/icon.png`} alt="Athas" width={24} height={24} />
-            <span>Athas</span>
+            <Image src={`${basePath}/icon.png`} alt="Lumide" width={24} height={24} />
+            <span>Lumide</span>
           </div>
         ),
         url: "/",
@@ -41,34 +41,34 @@ export default function Layout({ children }: { children: ReactNode }) {
         collapsible: true,
         banner: (
           <a
-            href="https://github.com/sponsors/athasdev"
+            href="https://github.com/sponsors/lumidedev"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 rounded-lg border border-fd-border bg-fd-card px-3 py-2 text-sm text-fd-muted-foreground transition-colors hover:bg-fd-accent hover:text-fd-accent-foreground"
           >
             <Heart className="size-4 text-pink-500" />
-            <span>Sponsor Athas</span>
+            <span>Sponsor Lumide</span>
           </a>
         ),
       }}
-      githubUrl="https://github.com/athasdev/athas"
+      githubUrl="https://github.com/lumidedev/lumide"
       links={[
         {
           text: "Changelog",
-          url: "https://github.com/athasdev/athas/blob/master/CHANGELOG.md",
+          url: "https://github.com/lumidedev/lumide/blob/master/CHANGELOG.md",
           active: "none",
         },
         {
           type: "icon",
           icon: <DiscordIcon />,
           text: "Discord",
-          url: "https://discord.gg/athas",
+          url: "https://discord.gg/lumide",
         },
         {
           type: "icon",
           icon: <XIcon />,
           text: "X",
-          url: "https://x.com/athasindustries",
+          url: "https://x.com/lumideindustries",
         },
       ]}
     >

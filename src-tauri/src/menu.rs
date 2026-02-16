@@ -307,7 +307,7 @@ pub fn create_menu_with_themes<R: tauri::Runtime>(
       .text("help", "Help")
       .text("report_bug", "Report a Bug")
       .separator()
-      .text("about_athas", "About Athas")
+      .text("about_lumide", "About Lumide")
       .build()?;
 
    // Main menu - unified structure for all platforms

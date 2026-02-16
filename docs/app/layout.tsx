@@ -4,33 +4,33 @@ import "./global.css";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
-const siteUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://athas.dev";
+const siteUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://lumide.dev";
 const basePath = "/docs";
 const docsUrl = `${siteUrl}${basePath}`;
 
 export const metadata: Metadata = {
   title: {
-    default: "Athas Documentation",
-    template: "%s | Athas Docs",
+    default: "Lumide Documentation",
+    template: "%s | Lumide Docs",
   },
-  description: "Documentation for Athas - A lightweight, cross-platform code editor built with Tauri",
+  description: "Documentation for Lumide - A lightweight, cross-platform code editor built with Tauri",
   metadataBase: new URL(siteUrl),
   icons: {
     icon: `${basePath}/icon.png`,
     apple: `${basePath}/icon.png`,
   },
   openGraph: {
-    title: "Athas Documentation",
-    description: "Documentation for Athas - A lightweight, cross-platform code editor built with Tauri",
+    title: "Lumide Documentation",
+    description: "Documentation for Lumide - A lightweight, cross-platform code editor built with Tauri",
     url: docsUrl,
-    siteName: "Athas Docs",
+    siteName: "Lumide Docs",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Athas Documentation",
-    description: "Documentation for Athas - A lightweight, cross-platform code editor built with Tauri",
-    creator: "@athasindustries",
+    title: "Lumide Documentation",
+    description: "Documentation for Lumide - A lightweight, cross-platform code editor built with Tauri",
+    creator: "@lumideindustries",
   },
 };
 

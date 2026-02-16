@@ -796,7 +796,7 @@ export const useAIChatStore = create<AIChatState & AIChatActions>()(
         },
       }),
       {
-        name: "athas-ai-chat-settings-v6",
+        name: "lumide-ai-chat-settings-v6",
         version: 2,
         partialize: (state) => ({
           mode: state.mode,

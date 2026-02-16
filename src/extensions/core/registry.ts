@@ -21,7 +21,7 @@ import type {
 
 // CDN URL for extension registry
 const REGISTRY_URL =
-  import.meta.env.VITE_EXTENSION_REGISTRY_URL || "https://athas.dev/extensions/registry.json";
+  import.meta.env.VITE_EXTENSION_REGISTRY_URL || "https://lumide.dev/extensions/registry.json";
 
 /**
  * Unified Extension Registry

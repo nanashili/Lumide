@@ -1,11 +1,11 @@
 {
-  "$schema": "https://athas.dev/schemas/extension.json",
-  "id": "athas.ocaml",
+  "$schema": "https://lumide.dev/schemas/extension.json",
+  "id": "lumide.ocaml",
   "name": "OCaml",
   "displayName": "OCaml",
   "version": "1.0.0",
   "description": "OCaml language support with syntax highlighting",
-  "publisher": "Athas",
+  "publisher": "Lumide",
   "categories": ["Language"],
   "languages": [
     {

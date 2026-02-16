@@ -15,5 +15,5 @@ Build steps:
    - web-core-linux-x64.tar.gz
    - web-core-win32-x64.tar.gz
 3. Compute SHA-256 for each and update extension.json installation.platforms.*.checksum/size.
-4. Upload tarballs to https://athas.dev/extensions/packages/web-core/ and update registry.json.
+4. Upload tarballs to https://lumide.dev/extensions/packages/web-core/ and update registry.json.
 

@@ -7,7 +7,7 @@ import { saveChatToDb } from "@/utils/chat-history-db";
  * to the new SQLite-based storage (v5)
  */
 
-const OLD_STORAGE_KEY = "athas-ai-chat-v4";
+const OLD_STORAGE_KEY = "lumide-ai-chat-v4";
 
 interface LegacyStorageState {
   state: {
@@ -137,7 +137,7 @@ export function clearLegacyData(): void {
 /**
  * Get migration status from new localStorage key
  */
-const MIGRATION_STATUS_KEY = "athas-chat-migration-status";
+const MIGRATION_STATUS_KEY = "lumide-chat-migration-status";
 
 interface MigrationStatus {
   completed: boolean;
